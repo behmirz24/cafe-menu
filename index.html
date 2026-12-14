@@ -171,6 +171,9 @@
         color: var(--ink-soft);
       }
       footer .addr { font-weight: 500; color: var(--ink); }
+      .studio-mark { display:block; width:36px; height:auto; margin:26px auto 0; opacity:.55; }
+      @media (prefers-color-scheme: dark) { .studio-mark { filter: invert(1); } }
+
 
       @media (max-width: 420px) {
         .hotel-name { font-size: 1.7rem; }
@@ -235,6 +238,7 @@
       <footer>
         <p class="addr">شیراز، خیابان لطفعلی‌خان زند، پشت مدرسه تاریخی خان</p>
         <p>نوش جان</p>
+        <img class="studio-mark" src="logo.png" alt="" aria-hidden="true" />
       </footer>
     </div>
   </body>
